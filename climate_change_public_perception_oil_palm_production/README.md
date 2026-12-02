@@ -332,7 +332,7 @@ In addition to the decadal spatial maps, seven multi-decadal ($1994\text{--}2024
 
 The integration of multi-temporal satellite remote sensing ($2014\text{--}2024$) and 30-year reanalysis climate charts ($1994\text{--}2024$) highlights dual environmental pressures on oil palm production in Ado-Ekiti and Ikere LGAs:
 
-1. **Synergistic Climatic Stress:** Although recent spatial rainfall totals ($2024$) and extreme wet years ($2023$) indicate higher precipitation volume, simultaneous post-$2012$/$2020$ increases in $T_{\max}$, Land Surface Temperature ($+0.80^\circ\text{C}$ maximum $\text{LST}$), and solar radiation—paired with unprecedented drops in minimum relative humidity ($2020\text{--}2024$)—substantially elevate Vapour Pressure Deficit ($\text{VPD}$) and atmospheric evaporative demand. Even when annual rainfall increases, episodic dry spells and high $\text{VPD}$ can induce stomatal closure and constrain oil palm productivity.
+1. **Synergistic Climatic Stress:** Although recent spatial rainfall totals ($2024$) and extreme wet years ($2023$) indicate higher precipitation volume, simultaneous post 2012/2020 increases in $T_{\max}$, Land Surface Temperature ($+0.80^\circ\text{C}$ maximum $\text{LST}$), and solar radiation—paired with unprecedented drops in minimum relative humidity ($2020\text{--}2024$)—substantially elevate Vapour Pressure Deficit ($\text{VPD}$) and atmospheric evaporative demand. Even when annual rainfall increases, episodic dry spells and high $\text{VPD}$ can induce stomatal closure and constrain oil palm productivity.
 2. **Urban Encroachment & Land Competition:** The spatial coincidence of declining $\text{NDVI}/\text{EVI}$, fragmented $\text{NDWI}$, rising $\text{LST}$, and expanding `Built-up Area` / `Bare land` around Ado-Ekiti and Ikere demonstrates that rapid urbanization is directly displacing vegetative cover and competing with perennial agricultural land.
 3. **Relevance to Agricultural & Spatial Planning:** Combining satellite biophysical monitoring and long-term climatic trend charting with local farmer perception provides agricultural extension agencies and state land-use planners with actionable spatial evidence to protect prime oil palm corridors and promote climate-smart plantation management.
 
@@ -357,8 +357,6 @@ Because fragmented high-NDWI zones and high evaporative demand coincide with str
 
 Enforce Agricultural Land-Use Zoning to Curb Urban Encroachment
 In direct response to the 2014–2024 conversion of Vegetation into Built-up Area and Bare land and the outward spread of high-LST and low-NDVI/EVI zones around Ado-Ekiti and Ikere, state urban and regional planning authorities should delineate and protect prime agricultural corridors. Practical implementation involves establishing peri-urban growth boundaries, designating the intact eastern and southern agricultural belts as protected perennial crop zones, and requiring environmental impact assessments before approving residential or commercial development on productive oil palm land.
-
-
 
 ---
 
