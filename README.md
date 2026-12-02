@@ -15,7 +15,6 @@ Welcome to my **Remote Sensing & Geographic Information Systems (GIS) Portfolio*
 ---
 
 ## Featured Project Categories
-## Featured Project Categories
 
 This portfolio is organized into **8 specialized project directories**, encompassing **123 thematic maps**, **15 statistical climate/crop charts**, and dedicated technical documentation (`README.md`) inside every folder.
 
@@ -63,13 +62,6 @@ This portfolio is organized into **8 specialized project directories**, encompas
   * **Study Area Maps (`Study_Area_Maps/`):** Administrative and regional boundary maps covering Oyo, Ondo, and Ekiti States (5 maps)
   * **Terrain Maps (`Terrain_Maps/`):** Digital Elevation Model (DEM) and terrain slope surfaces (2 maps)
   * **Vegetation & Water Maps (`Vegetation_Maps/`):** NDVI vegetation vigor and NDWI surface water index maps (2 maps)
-| # | Project Category | Focus & Techniques | Folder Link |
-|---|---|---|---|
-| **01** | **Environmental Threats to UNESCO Heritage Sites (SW Nigeria)** | Multi-criteria spatial overlay, buffer encroachment analysis, LULC change detection | [View Project](./Environmental_Heritage_Assessment/README.md) |
-| **02** | **Poaching Hotspots in Okomu National Park, Nigeria** | Getis-Ord Gi* spatial clustering, Kernel Density Estimation, least-cost patrol modelling | [View Project](./Okomu_Poaching_Hotspots/README.md) |
-| **04** | **Flood Risk Assessment** | Analytical Hierarchy Process (AHP), Topographic Wetness Index (TWI), hydrological modelling | [View Project](./Flood_Risk_Assessment/README.md) |
-| **05** | **Soil Erosion Assessment** | Revised Universal Soil Loss Equation (RUSLE), R, K, LS, C, and P factor raster modelling | [View Project](./Soil_Erosion_Assessment/README.md) |
-| **06** | **Other Geospatial & Remote Sensing Maps** | Study area maps, Random Forest LULC, SRTM DEM, Slope, NDVI, and NDWI outputs | [View Gallery](./Other_Geospatial_Maps/README.md) |
 
 ---
 
