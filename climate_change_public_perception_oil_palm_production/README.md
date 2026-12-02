@@ -338,6 +338,9 @@ The integration of multi-temporal satellite remote sensing ($2014\text{--}2024$)
 
 ---
 
+## Conclusion and Recommendations
+
+### Conclusion
 
 
-
+### Recommendations
