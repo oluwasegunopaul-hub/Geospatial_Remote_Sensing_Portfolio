@@ -274,7 +274,7 @@ Standardized map layouts incorporating geographic coordinate grids, north arrows
 | **July** | $53.6$ | $54.30$ | $36.25$ | $17.24$ | $39.70$ | `rrarp_24` matches coastal peak magnitude; other models underpredict coastal intensity. |
 | **August** | $29.7$ | $23.07$ | $79.21$ | $35.13$ | $6.36$ | Models miss northern Sahelian peak and southern "August Break" dry anomaly. |
 | **September** | $34.2$ | $185.51$ | $59.84$ | $206.52$ | $78.99$ | Large positive intensity overestimation in northwest/north-central sector across models. |
-| **October** | $25.8$ | `[Not shown]` | $24.20$ | $24.81$ | $43.63$ | `rrecmwf_24` closely matches southern second rainy season peak and spatial distribution. |
+| **October** | $25.8$ |  | $24.20$ | $24.81$ | $43.63$ | `rrecmwf_24` closely matches southern second rainy season peak and spatial distribution. |
 | **November** | $18.9$ | $21.25$ | $16.85$ | $7.19$ | $16.55$ | Models capture broad drying trend but displace residual rains from Oyo/Osun to the coast. |
 | **December** | $16.1$ | $5.49$ | $5.52$ | $2.34$ | $2.46$ | Strong multi-model consensus on nationwide Harmattan dryness and coastal trace showers. |
 
