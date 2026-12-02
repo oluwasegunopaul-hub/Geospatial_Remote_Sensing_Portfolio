@@ -16,7 +16,7 @@ Welcome to my **Remote Sensing & Geographic Information Systems (GIS) Portfolio*
 
 ## Featured Project Categories
 
-This portfolio is organized into **8 specialized project directories**, encompassing **123 thematic maps**, **15 statistical climate/crop charts**, and dedicated technical documentation (`README.md`) inside every folder.
+This portfolio is organized into **8 specialized project directories**, encompassing **107 thematic maps**, **15 statistical climate charts**, and dedicated technical documentation (`README.md`) inside every folder.
 
 ### Portfolio Overview
 
