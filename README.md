@@ -39,7 +39,7 @@ This portfolio is organized into **8 specialized project directories**, encompas
 * **[Environmental Heritage & Ecotourism Risk Assessment](./Environmental_Heritage_Assessment/)**
   Evaluates two decades (2002, 2014, 2024) of land-cover change, forest loss, thermal anomalies (LST), built-up encroachment (NDBI), surface wetness (MNDWI), and precipitation dynamics around heritage and ecotourism zones, culminating in a **UNESCO Composite Threat Index** and **Environmental Risk Index**.
 * **[Okomu National Park Poaching Hotspots](./Okomu_Poaching_Hotspots/)**
-  Combines **Getis-Ord $G_i^*$ hotspot analysis** and **patrol accessibility modeling** with pre- and post-incident vegetation, soil-adjusted, built-up, and tillage indices (NDVI, SAVI, NDBI, NDTI) to support anti-poaching surveillance and protected-area management.
+  Combines **hotspot analysis** with pre- and post-incident vegetation, soil-adjusted, built-up, and tillage indices (NDVI, SAVI, NDBI, NDTI) to support anti-poaching surveillance and protected-area management.
 
 #### 2. Hydrological & Land Degradation Hazard Modeling
 * **[Flood Susceptibility, Risk & Inundation Modeling (AHP)](./Flood_Risk_Assessment/)**
